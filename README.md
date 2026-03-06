@@ -1,4 +1,4 @@
-# Premium PERN Auth System
+# PERN Auth System
 
 A high-performance, secure, and visually stunning Full-Stack Authentication System built with the PERN (PostgreSQL, Express, React, Node.js) stack. This project features a premium glassmorphic UI, security-hardened backend, and a robust JWT-based session management system.
 
